@@ -1,0 +1,19 @@
+config/prow/plugins.yaml
+  s_81658d759d283f::t_12ac50f52baa96 2130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c8ab05052f275d83ca28213caae739388576f81f",
+  "prompts": {},
+  "sessions": {
+    "s_81658d759d283f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f47-96d7-7f40-a872-dfc3a36ad46b",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
